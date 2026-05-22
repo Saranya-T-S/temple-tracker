@@ -1,0 +1,17 @@
+body{
+  background-color: azure;  
+    
+    
+}
+
+#left{
+    background-color: beige;
+    height:50vh;
+    width: 50vb;
+}
+
+#right{
+    background-color: beige;
+    height:50vh;
+    width: 50vb;
+}
